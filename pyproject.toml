@@ -21,7 +21,7 @@ dependencies = ["mcp>=1.0.0"]
 
 [project.urls]
 Homepage = "https://meok.ai"
-Repository = "https://github.com/CSOAI-ORG/coppa-ferpa-mcp"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/coppa-ferpa-mcp"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
